@@ -75,6 +75,13 @@ small { font-size: 14px; line-height: 21px; }
 .tile { aspect-ratio: 921 / 800; }
 .landing .tile { position: relative; width: 100%; max-height: calc(100svh - 48px); }
 .landing .tile img { position: absolute; inset: 0; }
+.project-cover[href="#jomo"] { --backdrop: url("assets/projects/jomo/july-36.jpg"); }
+.project-cover[href="#plafin"] { --backdrop: url("assets/projects/plafin/may-14.jpg"); }
+.project-cover:is([href="#jomo"], [href="#plafin"])::before {
+  content: ""; position: absolute; inset: -8%; background: center / cover var(--backdrop);
+  filter: blur(30px) brightness(.75);
+}
+.project-cover:is([href="#jomo"], [href="#plafin"]) img { object-fit: contain; }
 .project-card { min-width: 0; }
 .project-caption { display: none; }
 .project-cover { position: relative; }
@@ -94,6 +101,36 @@ small { font-size: 14px; line-height: 21px; }
 .pair .tile { aspect-ratio: 455.5 / 800; }
 .case-gallery img { height: auto; border-radius: 16px; }
 .case-gallery .pair { align-items: start; }
+.social-gallery { min-width: 0; grid-template-columns: minmax(0, 1fr); align-items: start; }
+@media (min-width: 1000px) {
+  .social-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+}
+.social-gallery h2, .post-album { grid-column: 1 / -1; }
+.social-gallery h2 { margin: 32px 0 4px; text-transform: capitalize; font-size: clamp(24px, 3vw, 40px); font-weight: 500; }
+.social-gallery h2:first-child { margin-top: 0; }
+.post-album {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center;
+  min-width: 0; gap: 14px; padding: 16px 0; border-block: 1px solid #303033;
+}
+.post-album h3 { margin: 0; font-size: clamp(16px, 1.5vw, 22px); font-weight: 500; }
+.post-album > span { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+.album-track {
+  grid-column: 1 / -1; justify-self: center; width: min(100%, 72svh); aspect-ratio: 1;
+  display: flex; min-width: 0; overflow-x: auto; scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain; scrollbar-width: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .album-track { scroll-behavior: smooth; }
+}
+.album-track img { flex: 0 0 100%; min-width: 0; height: 100%; object-fit: contain; scroll-snap-align: start; }
+.album-previews { grid-column: 1 / -1; display: flex; justify-content: center; gap: 6px; }
+.album-previews button {
+  min-width: 0; flex: 0 1 64px; background: none; border: 2px solid transparent;
+  padding: 2px; border-radius: 9px; opacity: .6; cursor: pointer;
+}
+.album-previews button:is(:hover, :focus-visible, [aria-pressed="true"]) { opacity: 1; }
+.album-previews button[aria-pressed="true"] { border-color: white; }
+.album-previews button img { border-radius: 5px; aspect-ratio: 1; height: auto; }
 @media (min-width: 761px) {
   .project .sidebar { max-height: calc(100svh - 48px); overflow-y: auto; }
 }
