@@ -354,13 +354,8 @@ const caseStudies = [
         "posts": [
           { "name": "july-21", "width": 1200, "height": 1500, "alt": "Snack break during a traffic jam" },
           { "name": "july-22", "width": 1200, "height": 1500, "alt": "A family snack break" },
-          {
-            "title": "Rainy days and deadlines",
-            "images": [
-              { "name": "july-23", "width": 1500, "height": 1500, "alt": "Rain, traffic and a work deadline" },
-              { "name": "july-24", "width": 1500, "height": 1500, "alt": "Snacking in the car and at the desk" }
-            ]
-          },
+          { "name": "july-23", "width": 1500, "height": 1500, "alt": "Rain, traffic and a work deadline" },
+          { "name": "july-24", "width": 1500, "height": 1500, "alt": "Snacking in the car and at the desk" },
           { "name": "july-25", "width": 1200, "height": 1500, "alt": "A rainy-day snack" }
         ]
       }
