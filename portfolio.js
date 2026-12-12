@@ -1,46 +1,43 @@
 const screens = [...document.querySelectorAll("[data-page]")];
 const projectPage = document.querySelector("[data-page='projects']");
-const projectCovers = [...projectPage.querySelectorAll(".project-cover")];
-const projectTitle = projectPage.querySelector("[data-project-title]");
-const projectDescription = projectPage.querySelector("[data-project-description]");
-const projectAction = projectPage.querySelector("[data-project-action]");
-let activeProject;
-let pendingProjectUpdate;
+const filters = [...projectPage.querySelectorAll(".project-filters button")];
+const cards = [...projectPage.querySelectorAll(".project-card")];
+const count = document.createElement("span");
+count.className = "filter-count";
 
-function updateProject() {
-  pendingProjectUpdate = undefined;
-  if (projectPage.hidden) return;
-
-  const viewportCenter = window.innerHeight / 2;
-  let closestCover = projectCovers[0];
-  let closestDistance = Infinity;
-
-  for (const cover of projectCovers) {
-    const { top, bottom } = cover.getBoundingClientRect();
-    const distance = Math.abs((top + bottom) / 2 - viewportCenter);
-    if (distance < closestDistance) {
-      closestCover = cover;
-      closestDistance = distance;
-    }
-  }
-
-  if (closestCover === activeProject) return;
-
-  activeProject = closestCover;
-  const caption = closestCover.nextElementSibling;
-  projectTitle.textContent = caption.querySelector("h2").textContent;
-  projectDescription.textContent = caption.querySelector("p").textContent;
-  projectAction.href = closestCover.getAttribute("href");
-  for (const label of projectAction.querySelectorAll(".label-window > span")) {
-    label.textContent = closestCover.querySelector("span").textContent;
-  }
+for (const card of cards) {
+  const cover = card.querySelector(".project-cover");
+  const project = caseStudies.find(item => "#" + item.slug === cover.hash);
+  const caption = document.createElement("div");
+  caption.className = "project-caption";
+  const label = card.dataset.label || card.dataset.categories.split(",").join("/");
+  caption.textContent = project.title + " - " + label;
+  card.append(caption);
 }
 
-function scheduleProjectUpdate() {
-  if (!projectPage.hidden && pendingProjectUpdate === undefined) {
-    pendingProjectUpdate = requestAnimationFrame(updateProject);
+function selectCategory(active) {
+  count.remove();
+  const category = active.textContent.trim();
+  let total = 0;
+  for (const card of cards) {
+    card.hidden = active !== filters[0] && !card.dataset.categories.split(",").includes(category);
+    if (!card.hidden) total++;
   }
+  for (const button of filters) {
+    button.setAttribute("aria-pressed", String(button === active));
+  }
+  count.textContent = total;
+  active.append(count);
 }
+
+for (const button of filters) {
+  button.addEventListener("click", () => {
+    selectCategory(button);
+    window.scrollTo({ top: 0, behavior: "instant" });
+    if (innerWidth <= 760) button.scrollIntoView({ inline: "nearest", block: "nearest" });
+  });
+}
+selectCategory(filters[0]);
 
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const motionSlots = [
@@ -110,7 +107,6 @@ function renderPage() {
   for (const screen of screens) screen.hidden = screen !== selected;
   currentScreen = selected;
   window.scrollTo({ top: 0, behavior: "instant" });
-  if (selected === projectPage) updateProject();
   if (!previous) return;
   if (previousPositions.length) moveMenu(selected, previousPositions);
 
@@ -131,8 +127,6 @@ function renderPage() {
 }
 
 window.addEventListener("hashchange", renderPage);
-window.addEventListener("scroll", scheduleProjectUpdate, { passive: true });
-window.addEventListener("resize", scheduleProjectUpdate);
 const mobileMenu = document.querySelector("#mobile-menu");
 document.querySelector("#open-menu").addEventListener("click", () => mobileMenu.showModal());
 document.querySelector("#close-menu").addEventListener("click", () => mobileMenu.close());
