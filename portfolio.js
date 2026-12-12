@@ -69,12 +69,40 @@ function stopEntryMotion() {
 
 reducedMotion.addEventListener("change", stopEntryMotion);
 
+function menuPositions(screen) {
+  const positions = new Map();
+  if (!screen?.classList.contains("landing") || reducedMotion.matches || innerWidth <= 760) {
+    return positions;
+  }
+  for (const link of screen.querySelectorAll(".sidebar nav a")) {
+    const range = document.createRange();
+    range.selectNodeContents(link);
+    positions.set(link.hash, range.getBoundingClientRect());
+  }
+  return positions;
+}
+
+function moveMenu(screen, previousPositions) {
+  const destinations = menuPositions(screen);
+  for (const link of screen.querySelectorAll(".sidebar nav a")) {
+    const from = previousPositions.get(link.hash);
+    const to = destinations.get(link.hash);
+    if (!from || !to) continue;
+    const offset = `translate(${from.left - to.left}px, ${from.top - to.top}px)`;
+    entryAnimations.push(link.animate(
+      [{ transform: offset }, { transform: "none" }],
+      { duration: 430, easing: "cubic-bezier(.33, 0, .18, 1)" }
+    ));
+  }
+}
+
 function renderPage() {
   const hash = location.hash.slice(1);
   const route = hash === "services" ? "skill" : hash;
   const selected = screens.find((screen) => screen.dataset.page === route) ?? screens[0];
 
   if (selected === currentScreen) return;
+  const previousPositions = menuPositions(currentScreen);
   stopEntryMotion();
   const previous = currentScreen && !reducedMotion.matches
     ? motionSlots.map(selector => contentKey(visibleContent(currentScreen, selector)))
@@ -84,6 +112,7 @@ function renderPage() {
   window.scrollTo({ top: 0, behavior: "instant" });
   if (selected === projectPage) updateProject();
   if (!previous) return;
+  if (previousPositions.size) moveMenu(selected, previousPositions);
 
   motionSlots.forEach((selector, index) => {
     const element = visibleContent(selected, selector);
