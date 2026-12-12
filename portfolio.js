@@ -70,24 +70,23 @@ function stopEntryMotion() {
 reducedMotion.addEventListener("change", stopEntryMotion);
 
 function menuPositions(screen) {
-  const positions = new Map();
-  if (!screen?.classList.contains("landing") || reducedMotion.matches || innerWidth <= 760) {
-    return positions;
+  if (!screen?.matches(".landing, .service, .about") || reducedMotion.matches || innerWidth <= 760) {
+    return [];
   }
-  for (const link of screen.querySelectorAll(".sidebar nav a")) {
+  // The fourth slot opens the resume on About Me.
+  const links = screen.querySelectorAll(".sidebar :is(.main-nav, .footer-nav) a");
+  return Array.from(links, link => {
     const range = document.createRange();
     range.selectNodeContents(link);
-    positions.set(link.hash, range.getBoundingClientRect());
-  }
-  return positions;
+    return { link, rect: range.getBoundingClientRect() };
+  });
 }
 
 function moveMenu(screen, previousPositions) {
   const destinations = menuPositions(screen);
-  for (const link of screen.querySelectorAll(".sidebar nav a")) {
-    const from = previousPositions.get(link.hash);
-    const to = destinations.get(link.hash);
-    if (!from || !to) continue;
+  for (const [index, { link, rect: to }] of destinations.entries()) {
+    const from = previousPositions[index]?.rect;
+    if (!from || (from.left === to.left && from.top === to.top)) continue;
     const offset = `translate(${from.left - to.left}px, ${from.top - to.top}px)`;
     entryAnimations.push(link.animate(
       [{ transform: offset }, { transform: "none" }],
@@ -102,7 +101,8 @@ function renderPage() {
   const selected = screens.find((screen) => screen.dataset.page === route) ?? screens[0];
 
   if (selected === currentScreen) return;
-  const previousPositions = menuPositions(currentScreen);
+  const throughHome = currentScreen?.dataset.page === "home" || selected.dataset.page === "home";
+  const previousPositions = throughHome ? menuPositions(currentScreen) : [];
   stopEntryMotion();
   const previous = currentScreen && !reducedMotion.matches
     ? motionSlots.map(selector => contentKey(visibleContent(currentScreen, selector)))
@@ -112,7 +112,7 @@ function renderPage() {
   window.scrollTo({ top: 0, behavior: "instant" });
   if (selected === projectPage) updateProject();
   if (!previous) return;
-  if (previousPositions.size) moveMenu(selected, previousPositions);
+  if (previousPositions.length) moveMenu(selected, previousPositions);
 
   motionSlots.forEach((selector, index) => {
     const element = visibleContent(selected, selector);
