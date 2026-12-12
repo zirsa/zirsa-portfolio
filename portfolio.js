@@ -1,4 +1,19 @@
 const screens = [...document.querySelectorAll("[data-page]")];
+const menuLinks = [...document.querySelectorAll("#mobile-menu nav a")];
+for (const screen of screens) {
+  const nav = screen.querySelector(".main-nav, .footer-nav");
+  if (nav) nav.append(...menuLinks.map(link => link.cloneNode(true)));
+}
+
+function markCurrentPage(screen) {
+  const section = screen.matches(".service") ? "skill"
+    : screen.matches(".project") ? "projects" : screen.dataset.page;
+  const links = screen.querySelectorAll(".main-nav a, .footer-nav a");
+  for (const link of [...menuLinks, ...links]) {
+    if (link.hash === "#" + section) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  }
+}
 const projectPage = document.querySelector("[data-page='projects']");
 const filters = [...projectPage.querySelectorAll(".project-filters button")];
 const cards = [...projectPage.querySelectorAll(".project-card")];
@@ -70,7 +85,6 @@ function menuPositions(screen) {
   if (!screen?.matches(".landing, .service, .about") || reducedMotion.matches || innerWidth <= 760) {
     return [];
   }
-  // The fourth slot opens the resume on About Me.
   const links = screen.querySelectorAll(".sidebar :is(.main-nav, .footer-nav) a");
   return Array.from(links, link => {
     const range = document.createRange();
@@ -106,6 +120,7 @@ function renderPage() {
     : null;
   for (const screen of screens) screen.hidden = screen !== selected;
   currentScreen = selected;
+  markCurrentPage(selected);
   window.scrollTo({ top: 0, behavior: "instant" });
   if (!previous) return;
   if (previousPositions.length) moveMenu(selected, previousPositions);
