@@ -429,25 +429,17 @@ function createAlbum(project, post) {
 }
 
 function renderGallery(gallery, project) {
-  if (project.months) {
-    gallery.classList.add("social-gallery");
-    for (const { month, posts } of project.months) {
-      const heading = document.createElement("h2");
-      heading.textContent = month;
-      gallery.append(heading);
-      for (const post of posts) {
-        gallery.append(post.images ? createAlbum(project, post) : createCaseImage(project, post));
-      }
-    }
-    return;
+  const items = project.images ?? project.months.flatMap(({ posts }) => posts);
+  const hasOpeningPair = items.length >= 2 && !items[0].images && !items[1].images;
+  if (hasOpeningPair) {
+    const pair = document.createElement("div");
+    pair.className = "pair";
+    pair.append(createCaseImage(project, items[0]), createCaseImage(project, items[1]));
+    gallery.append(pair);
   }
-  const pair = document.createElement("div");
-  pair.className = "pair";
-  gallery.append(pair);
-  project.images.forEach((asset, position) => {
-    const parent = position < 2 ? pair : gallery;
-    parent.append(createCaseImage(project, asset));
-  });
+  for (const item of items.slice(hasOpeningPair ? 2 : 0)) {
+    gallery.append(item.images ? createAlbum(project, item) : createCaseImage(project, item));
+  }
 }
 
 for (const [index, project] of caseStudies.entries()) {

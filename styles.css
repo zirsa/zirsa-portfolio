@@ -101,13 +101,6 @@ small { font-size: 14px; line-height: 21px; }
 .pair .tile { aspect-ratio: 455.5 / 800; }
 .case-gallery img { height: auto; border-radius: 16px; }
 .case-gallery .pair { align-items: start; }
-.social-gallery { min-width: 0; grid-template-columns: minmax(0, 1fr); align-items: start; }
-@media (min-width: 1000px) {
-  .social-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-}
-.social-gallery h2, .post-album { grid-column: 1 / -1; }
-.social-gallery h2 { margin: 32px 0 4px; text-transform: capitalize; font-size: clamp(24px, 3vw, 40px); font-weight: 500; }
-.social-gallery h2:first-child { margin-top: 0; }
 .post-album {
   display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center;
   min-width: 0; gap: 14px; padding: 16px 0; border-block: 1px solid #303033;
