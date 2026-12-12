@@ -76,12 +76,14 @@ small { font-size: 14px; line-height: 21px; }
 .landing .tile { position: relative; width: 100%; max-height: calc(100svh - 48px); }
 .landing .tile img { position: absolute; inset: 0; }
 .project-cover[href="#jomo"] { --backdrop: url("assets/projects/jomo/july-36.jpg"); }
+.project-cover[href="#42teaoff"] { --backdrop: url("assets/projects/42teaoff/post-03.jpg"); }
+.project-cover[href="#biomii"] { --backdrop: url("assets/projects/biomii/post-08.jpg"); }
 .project-cover[href="#plafin"] { --backdrop: url("assets/projects/plafin/may-14.jpg"); }
-.project-cover:is([href="#jomo"], [href="#plafin"])::before {
+.project-cover:is([href="#jomo"], [href="#plafin"], [href="#42teaoff"], [href="#biomii"])::before {
   content: ""; position: absolute; inset: -8%; background: center / cover var(--backdrop);
   filter: blur(30px) brightness(.75);
 }
-.project-cover:is([href="#jomo"], [href="#plafin"]) img { object-fit: contain; }
+.project-cover:is([href="#jomo"], [href="#plafin"], [href="#42teaoff"], [href="#biomii"]) img { object-fit: contain; }
 .project-card { min-width: 0; }
 .project-caption { display: none; }
 .project-cover { position: relative; }
@@ -101,12 +103,14 @@ small { font-size: 14px; line-height: 21px; }
 .pair .tile { aspect-ratio: 455.5 / 800; }
 .case-gallery img { height: auto; border-radius: 16px; }
 .case-gallery .pair { align-items: start; }
+@media (min-width: 761px) {
+  .case-gallery .pair { grid-template-columns: minmax(0, var(--left, 1fr)) minmax(0, var(--right, 1fr)); }
+}
 .post-album {
-  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center;
+  display: grid; grid-template-columns: minmax(0, 1fr); align-items: center;
   min-width: 0; gap: 14px; padding: 16px 0; border-block: 1px solid #303033;
 }
-.post-album h3 { margin: 0; font-size: clamp(16px, 1.5vw, 22px); font-weight: 500; }
-.post-album > span { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+.post-album > span { justify-self: end; color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
 .album-track {
   grid-column: 1 / -1; justify-self: center; width: min(100%, 72svh); aspect-ratio: 1;
   display: flex; min-width: 0; overflow-x: auto; scroll-snap-type: x mandatory;

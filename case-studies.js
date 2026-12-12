@@ -365,6 +365,118 @@ const caseStudies = [
         ]
       }
     ]
+  },
+  {
+    "title": "42 Tee-Off",
+    "slug": "42teaoff",
+    "category": "Social Media",
+    "description": "Golf club rentals, rewards and first lessons at 42 Tee-Off, with a Valentine’s invitation to try the range together.",
+    "chapters": [
+      "A first visit to a driving range comes with practical questions. Can I rent clubs? How much will it cost? Do I need experience before I show up?",
+      "I gave each post one job, from explaining rental options to inviting someone along for a first swing.",
+      "I set prices and points in bold blocks of green and red. For the beginner post, I used the golf ball in the logo as the O in “NO” and paired it with a lesson in progress.",
+      "The rental card puts the rates side by side for a quick comparison. The Valentine’s post trades the price grid for an open sky and a couple on the course, leaving room for the invitation."
+    ],
+    "images": [
+      {
+        "name": "post-01",
+        "width": 1200,
+        "height": 1200,
+        "alt": "Club rental rates for regular and premium sets"
+      },
+      {
+        "name": "post-02",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Golf rewards and free practice hours"
+      },
+      {
+        "name": "post-03",
+        "width": 1200,
+        "height": 1200,
+        "alt": "Instructor guiding a first swing"
+      },
+      {
+        "name": "post-04",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Love at First Swing Valentine’s invitation"
+      }
+    ]
+  },
+  {
+    "title": "Biomiii",
+    "slug": "biomii",
+    "category": "Social Media",
+    "description": "A social series for Biomiii that moves between product explainers, customer reviews and everyday family routines.",
+    "chapters": [
+      "Ingredient names, daily routines and customer experiences all compete for space on a small screen. Giving them equal weight would make the posts hard to scan.",
+      "I built each composition around one familiar object or moment. A calendar introduces a daily routine, a family meal gives the product a setting and a stack of review cards brings customer voices forward.",
+      "I paired warm cream backgrounds with amber highlights and kept the green label visible. I used short headings, ingredient illustrations and small review cards to break up denser information.",
+      "The calendar can be read at a glance, while the ingredient guide gives readers space to pause over each term. The same type and colour cues carry through to the family photographs."
+    ],
+    "images": [
+      {
+        "name": "post-01",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Three illustrated ingredient groups"
+      },
+      {
+        "name": "post-02",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Biomiii bottle beside a digestive illustration"
+      },
+      {
+        "name": "post-03",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Different age groups around the product"
+      },
+      {
+        "name": "post-04",
+        "width": 1080,
+        "height": 1080,
+        "alt": "A family giving a gift"
+      },
+      {
+        "name": "post-05",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Review cards layered over a product photograph"
+      },
+      {
+        "name": "post-06",
+        "width": 1500,
+        "height": 1500,
+        "alt": "A family gathered for a meal"
+      },
+      {
+        "name": "post-07",
+        "width": 1080,
+        "height": 1080,
+        "alt": "A desk scene framed by yellow notes"
+      },
+      {
+        "name": "post-08",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Product bottle against a shield outline"
+      },
+      {
+        "name": "post-09",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Customer reviews around a Biomiii bottle"
+      },
+      {
+        "name": "post-10",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Capsules on a weekly calendar"
+      }
+    ]
   }
 ];
 
@@ -393,8 +505,6 @@ function createAlbum(project, post) {
   const album = document.createElement("section");
   album.className = "post-album";
   album.setAttribute("aria-label", post.title);
-  const heading = document.createElement("h3");
-  heading.textContent = post.title;
   const count = document.createElement("span");
   count.setAttribute("aria-live", "polite");
   const track = document.createElement("div");
@@ -424,21 +534,30 @@ function createAlbum(project, post) {
   track.addEventListener("scroll", () => {
     if (track.clientWidth) selectSlide(Math.round(track.scrollLeft / track.clientWidth));
   }, { passive: true });
-  album.append(heading, count, track, previews);
+  album.append(count, track, previews);
   return album;
 }
 
 function renderGallery(gallery, project) {
   const items = project.images ?? project.months.flatMap(({ posts }) => posts);
-  const hasOpeningPair = items.length >= 2 && !items[0].images && !items[1].images;
-  if (hasOpeningPair) {
-    const pair = document.createElement("div");
-    pair.className = "pair";
-    pair.append(createCaseImage(project, items[0]), createCaseImage(project, items[1]));
-    gallery.append(pair);
-  }
-  for (const item of items.slice(hasOpeningPair ? 2 : 0)) {
-    gallery.append(item.images ? createAlbum(project, item) : createCaseImage(project, item));
+  for (let i = 0; i < items.length; i++) {
+    const item = items[i];
+    const next = items[i + 1];
+    if (item.images) {
+      gallery.append(createAlbum(project, item));
+    } else if ((i === 0 || project.category === "Social Media") && next && !next.images) {
+      const pair = document.createElement("div");
+      pair.className = "pair";
+      if (project.category === "Social Media") {
+        pair.style.setProperty("--left", item.width / item.height + "fr");
+        pair.style.setProperty("--right", next.width / next.height + "fr");
+      }
+      pair.append(createCaseImage(project, item), createCaseImage(project, next));
+      gallery.append(pair);
+      i++;
+    } else {
+      gallery.append(createCaseImage(project, item));
+    }
   }
 }
 
