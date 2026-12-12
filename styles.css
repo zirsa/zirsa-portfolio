@@ -103,12 +103,11 @@ small { font-size: 14px; line-height: 21px; }
 .gallery { display: grid; align-content: start; gap: 24px; }
 .tile, .service-image { display: block; overflow: hidden; border-radius: 16px; }
 .tile { aspect-ratio: 921 / 800; }
-.landing .tile { position: relative; width: 100%; max-height: calc(100svh - 48px); }
-@media (min-width: 761px) {
-  [data-page="home"] .tile {
-    /* Leave room for the top inset, gallery gap and a glimpse of the next cover. */
-    max-height: calc(100svh - 48px - clamp(48px, 8svh, 88px));
-  }
+.landing .tile {
+  position: relative;
+  width: 100%;
+  /* Leave room for the top inset, gallery gap and a glimpse of the next cover. */
+  max-height: calc(100svh - 48px - clamp(48px, 8svh, 88px));
 }
 .landing .tile img { position: absolute; inset: 0; }
 .project-cover[href="#jomo"] { --backdrop: url("assets/projects/jomo/july-36.jpg"); }
@@ -309,7 +308,7 @@ details p { margin-block: 8px; }
   }
   .landing .tile { max-height: none; }
   @media (max-height: 760px) and (orientation: portrait) {
-    [data-page="home"] .tile { max-height: max(60vw, calc(100svh - 440px)); }
+    .landing .tile { max-height: max(60vw, calc(100svh - 440px)); }
   }
   .project-cover::after, .project-cover span { display: none; }
   .service-image { height: auto; min-height: 0; }
