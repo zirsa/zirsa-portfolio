@@ -5,10 +5,10 @@ const caseStudies = [
     category: "Branding / Packaging",
     description: "A deodorant family built around a quiet wordmark and five distinct scent cues.",
     chapters: [
-      ["The scent system","Mint Mineral, Citrus Air and Sage Mist take their cues from cool blue, yellow and sage. White Tea Musk and the unscented edition sit at the quieter end of the palette. Set side by side, the colours make the range easy to scan."],
-      ["Reading the pack","The tall Residue wordmark runs up the cylinder. Smaller scent names sit beside it, leaving the shape of the pack and its wash of colour visible."],
-      ["From shelf to hand","The lineup shows what stays consistent across five packs. The hand-held photograph gives the cylinders a sense of scale and brings three scents into the same frame."],
-      ["Social art direction","The social layouts move between close crops of the lettering, individual pack portraits and small groups. A soft, grainy colour field carries the packaging palette into the background."]
+      "Five deodorants share the same cylindrical pack. How could someone find a favourite scent on the shelf when every product has the same shape and the scent itself is sealed inside?",
+      "I wanted each scent to leave a trace of colour on the pack. A cool wash of blue could suggest mint, while a brighter yellow could hint at citrus before anyone read the label.",
+      "I set the Residue name vertically along the tube and placed the scent beside it. I kept the lettering in the same position across all five packs, then varied the hue and intensity of the grainy gradients.",
+      "The full lineup shows why the colour sits low on each tube. It gives shoppers a way to pick out a scent while the pale upper half keeps the five packs visually connected, even in a close crop for social media."
     ],
     images: [
       {"name":"mint-mineral","alt":"Mint Mineral pack on a blue field","width":1200,"height":1500},
@@ -25,10 +25,10 @@ const caseStudies = [
     category: "Branding / Art direction",
     description: "A bar identity that takes the amber light of a cocktail and carries it into print.",
     chapters: [
-      ["Light and atmosphere","Amber drinks, a dark counter and small pools of light set the mood. The curved highlight on a glass reappears as a band of light across the interior artwork."],
-      ["Wordmark and colour","The lowercase Grotto signature shifts between a light mark on an orange field and a dark mark on a pale coaster. The restrained lettering leaves room for the colour and texture of the drink."],
-      ["At the bar","The menu separates the drink list into columns against a burnt-orange ground. On the coaster, the same identity has a much smaller job: a single signature beneath the glass."],
-      ["Cards and campaign","Business cards carry the warm gradient onto paper. The campaign alternates between the bartender at work, the finished cocktail and wider views of the room."]
+      "A cocktail bar has two very different reading conditions. Guests need to scan a menu in low light, while someone seeing a photograph online has only a moment to get a feel for the room.",
+      "I took the amber glow at the edge of a glass as the starting point. I wanted a business card picked up the next morning to bring back the light of the bar.",
+      "I paired a lowercase wordmark with burnt orange and deep brown. I carried the glow into gradients on the cards, then used a flatter background and aligned columns on the drinks menu to keep the names easy to follow.",
+      "The menu gives the drink list room, the coaster carries just the signature, and the photographs bring back the glow. The amount of detail changes with the distance between the guest and each piece."
     ],
     images: [
       {"name":"coaster","alt":"Cocktail on a Grotto coaster","width":1280,"height":1600},
@@ -45,10 +45,10 @@ const caseStudies = [
     category: "Brand identity / Applications",
     description: "A board-game identity that turns a die into a compact graphic signature.",
     chapters: [
-      ["The starting image","A single die sits in the palm of a hand on the opening board. The scale of the object gives the name a direct link to the act of playing."],
-      ["Building the mark","The identity board shows the name on one line, stacked, and paired with a die. The compact symbol gives the brand a recognisable shape even when there is little room for lettering."],
-      ["Colour and contrast","White type stands out on the midnight-blue sign. The inverse version places dark lettering on a light field, a combination also used across the printed cards."],
-      ["Across sizes","The signboard and building façade test the wordmark at a distance. On the cap, the small embroidered symbol takes over the role of the full name."]
+      "The Junkdice name needed to work across a building façade and a small patch of embroidery. Shrinking one long wordmark to fit the cap would leave very little room for the letters.",
+      "I started with the object players pass around the table. A single die could stand in for the full name wherever space was tight and still give a clue about the world of board games.",
+      "I drew a compact dice symbol, stacked the lettering for square layouts and kept a horizontal version for wide signs. I used midnight blue and white to give the edges of each shape a clear silhouette.",
+      "The façade spells out Junkdice for people approaching the building. On the cap, the die can be larger and clearer on its own. The stationery pairs the two so people can connect the symbol with the name."
     ],
     images: [
       {"name":"sign","alt":"Junkdice sidewalk sign","width":1200,"height":1200},
@@ -65,10 +65,10 @@ const caseStudies = [
     category: "Brand identity / Packaging",
     description: "An ice-cream identity that pairs leafy green and pink with illustrations of ingredients.",
     chapters: [
-      ["Nature in every scoop","The outdoor campaign puts the line “Nature in every scoop” in large lettering beside a leaf. That pairing introduces the ingredient theme before a customer sees the menu."],
-      ["A family of ingredients","On the menu, fruit and ingredient illustrations gather around the lettering. On the wider billboard they sit in a row, each with enough space to read as an individual shape."],
-      ["From menu to takeaway","The menu uses green on pink, while the business cards reverse between light and dark greens. The paper bag strips the illustrations back to outlines so the kraft surface becomes part of the design."],
-      ["Outside the shop","The round projecting sign gives the name a compact silhouette. The rectangular street poster opens the composition up for a larger headline and a single oversized leaf."]
+      "The ingredients give each ice cream its character, but there’s only so much a flavour name can convey. I wanted people passing the shop to get a taste of the range before opening the menu.",
+      "“Nature in every scoop” gave me a way to connect the street poster to the counter. Each ingredient could become a little illustration that customers would meet again as they chose a flavour.",
+      "I paired leafy green lettering with a pink menu cover and arranged fruit illustrations around the title. For the street poster I enlarged a single leaf, then simplified the drawings into outlines for the kraft bag.",
+      "The street poster has one clear shape to catch the eye from a distance. Up close, the menu rewards a longer look with smaller details. The bag carries those same drawings out of the shop."
     ],
     images: [
       {"name":"menu","alt":"Khewwhan illustrated pink menu","width":1244,"height":1600},
@@ -85,10 +85,10 @@ const caseStudies = [
     category: "Brand identity / Editorial",
     description: "A furniture identity built from the silhouettes of chairs and the spaces around them.",
     chapters: [
-      ["Furniture as a motif","The chair appears both as a photographed object and as a flat silhouette. The shift in detail lets the same subject work as a product image, a pattern or a single graphic mark."],
-      ["A modular graphic language","A grid collects small furniture silhouettes into a family of signs. Enlarging just one of them turns the grid’s visual vocabulary into a bold poster composition."],
-      ["Paper and material","The brochure pairs a spacious cover with furniture photography. Warm ivory and olive tones connect the printed pieces to the wood and fabric in the product imagery."],
-      ["An identity in the street","A projecting sign carries the wordmark on its own. In the framed poster, a photographed chair becomes the focus and the brand takes a quieter position around it."]
+      "Furniture photography shows how a chair sits in a room, but the room can steal the attention. I needed a way to make the furniture recognisable even on a small card or a passing glance at a sign.",
+      "I looked at the empty spaces between a chair’s back, seat and legs. Those gaps give each piece a distinctive outline, so I used the silhouettes as the building blocks of the identity.",
+      "I reduced the furniture to flat shapes and arranged them in a grid. For the posters I pulled out individual shapes and enlarged them. I chose olive and ivory to sit comfortably beside the wood and fabric in the photographs.",
+      "The brochure keeps the photographs large enough to show texture and scale. The posters use a single silhouette for a faster read, while the repeating pattern brings the wider collection together on smaller printed pieces."
     ],
     images: [
       {"name":"interior","alt":"Arketype interior and wordmark","width":1080,"height":1350},
@@ -106,10 +106,10 @@ const caseStudies = [
     category: "Branding / Skincare packaging",
     description: "A skincare range held together by a shared label and a soft colour for each product.",
     chapters: [
-      ["A family of forms","A jar, squeeze tubes and pump bottles sit together in the collection image. Their different shapes suggest how each product is used, while the repeated Thérapeau wordmark ties them together."],
-      ["Colour by product","Sage green identifies the emulsion, lavender the restorative balm, and pink the cream jar. The serum and cleanser introduce ivory and peach, extending the range without changing the lettering."],
-      ["Label hierarchy","The wordmark is given space near the top of the label. Smaller product information sits below, letting the family name read first across both narrow tubes and wider jars."],
-      ["Campaign compositions","The campaign moves from a group portrait to tighter product studies. Repeated jars create a rhythm on pink, while a single green bottle shares its frame with an editorial headline."]
+      "A cream jar gives a label plenty of width and very little height. A narrow tube does the opposite. I needed the range to feel related while making it easy to tell products apart in a daily routine.",
+      "I treated the brand name as a familiar landmark and gave each product a colour of its own. Someone looking for the same product each morning could recognise it by both shape and shade.",
+      "I adjusted the spacing around the wordmark for each container and set the product details beneath it. I paired sage with the emulsion, lavender with the balm and soft pink with the cream jar.",
+      "The group photograph shows how the shared lettering connects the different containers. In individual campaign images, I extended each pack’s colour into the background so a single product could carry the composition."
     ],
     images: [
       {"name":"collection-detail","alt":"Thérapeau packaging family in pastel colours","width":1080,"height":1350},
@@ -125,24 +125,12 @@ const caseStudies = [
   "slug": "meme-my-day",
   "category": "Creative Campaign / Thesis",
   "description": "A thesis project for Bangkok’s BTS commute. A rabbit on a station poster invites passengers to turn the mood of their journey into a meme.",
-  "chapters": [
-    [
-      "Rush hour at Siam",
-      "The project began with observations at Siam station. On a crowded commute, even a small frustration can feel familiar to the person next to you. I used that shared experience as the starting point for a campaign about everyday moods."
+  chapters: [
+      "While observing rush hour at Siam station for my thesis, I kept coming back to the short stretches of waiting between trains. What could someone do in that time to share a frustrating moment with another commuter?",
+      "I imagined a station poster that passengers could finish themselves. An orange rabbit would set up the joke, and each rider could give it a mood and a caption drawn from their own journey.",
+      "I mapped out possible placements on signs, advertising panels and floors. I then built a Figma prototype that takes riders from a QR code to a mobile editor where they can choose a mood, pick a meme and change the text.",
+      "I chose a mobile site so riders could start from a poster without installing an app. The prototype also includes a shared Meme World gallery and a LINE entry point, giving the idea a life beyond the wait for one train."
     ],
-    [
-      "A poster you can play with",
-      "An orange rabbit appears across proposed station signs, advertising panels and floor graphics. A QR code takes passengers from the physical artwork to a mobile site they can open while they wait."
-    ],
-    [
-      "Make the mood your own",
-      "In the Figma prototype, passengers choose a mood, pick a meme and edit its caption. Seeing the same character carry different words turns a campaign image into something a passenger can use to describe their own day."
-    ],
-    [
-      "Beyond the first meme",
-      "Meme World, challenges and reward screens extend the prototype beyond the editor. The LINE entry flow gives passengers another way back into the experience after they leave the station."
-    ]
-  ],
   "images": [
     {
       "name": "identity",
@@ -202,6 +190,7 @@ const caseStudies = [
 }
 ];
 
+const chapterTitles = ["Discover", "Ideate", "Design", "Delivery"];
 const caseTemplate = document.querySelector("#case-study");
 
 function projectIcon(project, size) {
@@ -231,13 +220,13 @@ for (const [index, project] of caseStudies.entries()) {
   section.querySelector(".project-header").prepend(projectIcon(project, 40));
 
   const chapters = section.querySelector(".case-chapters");
-  for (const [title, copy] of project.chapters) {
+  for (const [index, copy] of project.chapters.entries()) {
     const details = document.createElement("details");
     details.name = "chapters-" + project.slug;
     const summary = document.createElement("summary");
     const paragraph = document.createElement("p");
     details.open = !chapters.childElementCount;
-    summary.textContent = title;
+    summary.textContent = chapterTitles[index];
     paragraph.textContent = copy;
     details.append(summary, paragraph);
     chapters.append(details);
