@@ -36,9 +36,14 @@ for (const card of cards) {
 }
 
 const filtersByName = new Map(filters.map(button => [button.textContent.trim(), button]));
-for (const link of document.querySelectorAll(".skill-projects")) {
+for (const link of document.querySelectorAll('a[href="#projects"]')) {
   link.addEventListener("click", () => {
     selectCategory(filtersByName.get(link.dataset.filter) || filters[0]);
+    // Selecting Projects again does not trigger a hashchange.
+    if (!projectPage.hidden) {
+      projectPage.querySelector(".project-filters").scrollLeft = 0;
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
   });
 }
 

@@ -588,11 +588,12 @@ for (const [index, project] of caseStudies.entries()) {
 
   const next = caseStudies[(index + 1) % caseStudies.length];
   const nextLink = section.querySelector(".next-project");
-  nextLink.href = "#" + next.slug;
+  const nextHash = "#" + next.slug;
+  nextLink.href = nextHash;
   nextLink.querySelector("span").textContent = "Next: " + next.title;
   nextLink.querySelector("span").prepend(projectIcon(next, 24));
   const mobileNext = section.querySelector(".case-next");
-  mobileNext.href = nextLink.href;
+  mobileNext.href = nextHash;
   mobileNext.textContent = nextLink.textContent;
   mobileNext.prepend(projectIcon(next, 24));
   caseTemplate.before(section);
