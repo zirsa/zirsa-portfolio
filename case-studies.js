@@ -480,18 +480,25 @@ const caseTemplate = document.querySelector("#case-study");
 
 function projectIcon(project, size) {
   const icon = new Image(size, size);
+  icon.loading = "lazy";
   icon.src = "assets/projects/" + project.slug + "/icon.png";
   icon.alt = "";
   return icon;
 }
 
-function createCaseImage(project, asset) {
+function createCaseImage(project, asset, thumbnail = false) {
   const image = document.createElement("img");
-  image.src = "assets/projects/" + project.slug + "/" + asset.name + ".jpg";
+  const base = "assets/responsive/" + project.slug + "-" + asset.name;
+  const original = "assets/projects/" + project.slug + "/" + asset.name + ".jpg";
+  image.loading = "lazy";
+  if (!thumbnail && asset.width > 800) {
+    image.sizes = "(max-width: 760px) min(400px, 100vw), 66vw";
+    image.srcset = base + "-800.webp 800w, " + original + " " + asset.width + "w";
+  }
+  image.src = thumbnail ? base + "-144.webp" : original;
   image.alt = asset.alt;
   image.width = asset.width;
   image.height = asset.height;
-  image.loading = "lazy";
   image.decoding = "async";
   return image;
 }
@@ -521,7 +528,7 @@ function createAlbum(project, post) {
     const button = document.createElement("button");
     button.type = "button";
     button.setAttribute("aria-label", "Show slide " + (index + 1) + ": " + asset.alt);
-    button.append(createCaseImage(project, asset));
+    button.append(createCaseImage(project, asset, true));
     button.addEventListener("click", () => track.scrollTo({ left: index * track.clientWidth }));
     previews.append(button);
   });

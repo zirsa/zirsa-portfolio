@@ -28,6 +28,18 @@ for (const card of cards) {
   const label = card.dataset.label || card.dataset.categories.split(",").join("/");
   caption.textContent = project.title + " - " + label;
   card.append(caption);
+  const homeCover = document.querySelector(`[data-page="home"] .project-cover[href="${cover.hash}"]`);
+  const wrapper = document.createElement("article");
+  wrapper.className = "project-card";
+  homeCover.replaceWith(wrapper);
+  wrapper.append(homeCover, caption.cloneNode(true));
+}
+
+const filtersByName = new Map(filters.map(button => [button.textContent.trim(), button]));
+for (const link of document.querySelectorAll(".skill-projects")) {
+  link.addEventListener("click", () => {
+    selectCategory(filtersByName.get(link.dataset.filter) || filters[0]);
+  });
 }
 
 function selectCategory(active) {
@@ -121,6 +133,9 @@ function renderPage() {
   for (const screen of screens) screen.hidden = screen !== selected;
   currentScreen = selected;
   markCurrentPage(selected);
+  if (selected === projectPage && innerWidth <= 760) {
+    projectPage.querySelector('[aria-pressed="true"]').scrollIntoView({ inline: "nearest", block: "nearest" });
+  }
   window.scrollTo({ top: 0, behavior: "instant" });
   if (!previous) return;
   if (previousPositions.length) moveMenu(selected, previousPositions);
