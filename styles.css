@@ -110,15 +110,7 @@ small { font-size: 14px; line-height: 21px; }
   max-height: calc(100svh - 48px - clamp(48px, 8svh, 88px));
 }
 .landing .tile img { position: absolute; inset: 0; }
-.project-cover[href="#jomo"] { --backdrop: url("assets/projects/jomo/july-36.jpg"); }
-.project-cover[href="#42teaoff"] { --backdrop: url("assets/projects/42teaoff/post-03.jpg"); }
-.project-cover[href="#biomii"] { --backdrop: url("assets/projects/biomii/post-08.jpg"); }
-.project-cover[href="#plafin"] { --backdrop: url("assets/projects/plafin/may-14.jpg"); }
-.project-cover:is([href="#jomo"], [href="#plafin"], [href="#42teaoff"], [href="#biomii"])::before {
-  content: ""; position: absolute; inset: -8%; background: center / cover var(--backdrop);
-  filter: blur(30px) brightness(.75);
-}
-.project-cover:is([href="#jomo"], [href="#plafin"], [href="#42teaoff"], [href="#biomii"]) img { object-fit: contain; }
+.project-cover[href="#jomo"] img { object-position: 50% 58%; }
 .project-card { min-width: 0; position: relative; }
 .project-cover { position: relative; }
 .project-cover::after,
