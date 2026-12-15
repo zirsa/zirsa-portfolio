@@ -3,12 +3,12 @@ const caseStudies = [
     title: "Residue",
     slug: "residue",
     category: "Branding / Packaging",
-    description: "A deodorant family built around a quiet wordmark and five distinct scent cues.",
+    description: "Zero Trace Freshness, a natural deodorant concept for a Designers Brief challenge.",
     chapters: [
-      "Five deodorants share the same cylindrical pack. How could someone find a favourite scent on the shelf when every product has the same shape and the scent itself is sealed inside?",
-      "I wanted each scent to leave a trace of colour on the pack. A cool wash of blue could suggest mint, while a brighter yellow could hint at citrus before anyone read the label.",
-      "I set the Residue name vertically along the tube and placed the scent beside it. I kept the lettering in the same position across all five packs, then varied the hue and intensity of the grainy gradients.",
-      "The full lineup shows why the colour sits low on each tube. It gives shoppers a way to pick out a scent while the pale upper half keeps the five packs visually connected, even in a close crop for social media."
+      "A white streak on a black shirt can be the first thing you notice after putting on deodorant. Then there’s the sticky feeling on your skin. Both are awkward reminders of a product you’d love to forget you’re wearing.",
+      "The name Residue gave me a useful contradiction. It names the very thing people want to avoid. I turned that tension into the idea behind the range, “Freshness that leaves nothing behind.”",
+      "I let each colour fade into a pale, mineral-like texture, as though the scent were dispersing in air. Cool blue suggests Mint Mineral, while yellow gives Citrus Air a brighter, sharper feel. The vertical wordmark stays put as the colour disappears.",
+      "I wanted the first impression to be lightness. On a second look, someone shopping for a scent should be able to follow the colours across the five sticks and spot the unscented option just as easily."
     ],
     images: [
       {"name":"mint-mineral","alt":"Mint Mineral pack on a blue field","width":1200,"height":1500},
@@ -23,12 +23,12 @@ const caseStudies = [
     title: "Grotto",
     slug: "grotto",
     category: "Branding / Art direction",
-    description: "A bar identity that takes the amber light of a cocktail and carries it into print.",
+    description: "A Different Kind of Night, a visual identity for a contemporary cocktail bar in Bangkok.",
     chapters: [
-      "A cocktail bar has two very different reading conditions. Guests need to scan a menu in low light, while someone seeing a photograph online has only a moment to get a feel for the room.",
-      "I took the amber glow at the edge of a glass as the starting point. I wanted a business card picked up the next morning to bring back the light of the bar.",
-      "I paired a lowercase wordmark with burnt orange and deep brown. I carried the glow into gradients on the cards, then used a flatter background and aligned columns on the drinks menu to keep the names easy to follow.",
-      "The menu gives the drink list room, the coaster carries just the signature, and the photographs bring back the glow. The amount of detail changes with the distance between the guest and each piece."
+      "Choosing a bar for a first date or a quiet catch-up involves a small gamble. A beautiful drink tells you little about the room. Will it feel special enough for the occasion, and relaxed enough to settle in?",
+      "I imagined the first few minutes of a visit, from finding a seat to watching the bartender finish a drink. I wanted someone looking at Grotto online to feel as though they were already at the counter.",
+      "I used close-ups of hands and glassware to show the care behind each pour. Wider shots leave space to picture a conversation. The amber light in both became a soft orange gradient on the cards, paired with sculptural lowercase lettering.",
+      "My hope was that someone could send a friend a single Grotto image and say, “This is the kind of night I had in mind.” The same warm glow on the menu and coaster carries that expectation into the room."
     ],
     images: [
       {"name":"coaster","alt":"Cocktail on a Grotto coaster","width":1280,"height":1600},
@@ -43,12 +43,12 @@ const caseStudies = [
     title: "Junkdice",
     slug: "junkdice",
     category: "Brand identity / Applications",
-    description: "A board-game identity that turns a die into a compact graphic signature.",
+    description: "A broken die for a board game studio that designs games with little or no dice rolling.",
     chapters: [
-      "The Junkdice name needed to work across a building façade and a small patch of embroidery. Shrinking one long wordmark to fit the cap would leave very little room for the letters.",
-      "I started with the object players pass around the table. A single die could stand in for the full name wherever space was tight and still give a clue about the world of board games.",
-      "I drew a compact dice symbol, stacked the lettering for square layouts and kept a horizontal version for wide signs. I used midnight blue and white to give the edges of each shape a clear silhouette.",
-      "The façade spells out Junkdice for people approaching the building. On the cap, the die can be larger and clearer on its own. The stationery pairs the two so people can connect the symbol with the name."
+      "You can spend an entire game setting up a clever move, only to lose it on one unlucky roll. For players who enjoy strategy, the frustrating part is wondering whether their decisions mattered at all.",
+      "Junkdice builds games around choices and their consequences. I decided to put the very object the studio tries to leave out of its games at the centre of its identity, then break it.",
+      "I split the die where its faces meet, leaving a dark gap at the centre. From a distance it still reads as a familiar game piece. Up close, the fracture interrupts the shape, even when the mark is embroidered on a cap.",
+      "I hoped the broken die would start a conversation at the game table. Explaining why it’s broken gives players a quick way to tell a friend what makes a Junkdice game worth trying."
     ],
     images: [
       {"name":"sign","alt":"Junkdice sidewalk sign","width":1200,"height":1200},
@@ -63,12 +63,12 @@ const caseStudies = [
     title: "Khewwhan",
     slug: "khewwhan",
     category: "Brand identity / Packaging",
-    description: "An ice-cream identity that pairs leafy green and pink with illustrations of ingredients.",
+    description: "A little taste of nature for city dwellers, built around a scoop of plant-based ice cream.",
     chapters: [
-      "The ingredients give each ice cream its character, but there’s only so much a flavour name can convey. I wanted people passing the shop to get a taste of the range before opening the menu.",
-      "“Nature in every scoop” gave me a way to connect the street poster to the counter. Each ingredient could become a little illustration that customers would meet again as they chose a flavour.",
-      "I paired leafy green lettering with a pink menu cover and arranged fruit illustrations around the title. For the street poster I enlarged a single leaf, then simplified the drawings into outlines for the kraft bag.",
-      "The street poster has one clear shape to catch the eye from a distance. Up close, the menu rewards a longer look with smaller details. The bag carries those same drawings out of the shop."
+      "For someone with an hour between meetings, getting out of the city for a breath of fresh air is a lovely thought. Even a sit-down dessert can feel like too much of a commitment on a working day.",
+      "I pictured a place you could visit on a lunch break, order a single cone and spend ten minutes surrounded by green. That small escape gave Khewwhan its character. It had to feel calm, casual and a little indulgent.",
+      "I gave the lettering a gentle tilt and drew fruit with uneven curves. Leafy green brings the garden into the identity. Strawberry pink and mango yellow put the pleasure of choosing a flavour front and centre.",
+      "I wanted the sign to make a quick stop feel welcome. The ingredients on the menu and takeaway bag should give someone a little of that garden feeling to carry back to the office."
     ],
     images: [
       {"name":"menu","alt":"Khewwhan illustrated pink menu","width":1244,"height":1600},
@@ -83,12 +83,12 @@ const caseStudies = [
     title: "Arketype",
     slug: "arketype",
     category: "Brand identity / Editorial",
-    description: "A furniture identity built from the silhouettes of chairs and the spaces around them.",
+    description: "An identity for an interior design studio that plans spaces around the daily lives of the people who use them.",
     chapters: [
-      "Furniture photography shows how a chair sits in a room, but the room can steal the attention. I needed a way to make the furniture recognisable even on a small card or a passing glance at a sign.",
-      "I looked at the empty spaces between a chair’s back, seat and legs. Those gaps give each piece a distinctive outline, so I used the silhouettes as the building blocks of the identity.",
-      "I reduced the furniture to flat shapes and arranged them in a grid. For the posters I pulled out individual shapes and enlarged them. I chose olive and ivory to sit comfortably beside the wood and fabric in the photographs.",
-      "The brochure keeps the photographs large enough to show texture and scale. The posters use a single silhouette for a faster read, while the repeating pattern brings the wider collection together on smaller printed pieces."
+      "A beautifully photographed room can still leave a future client wondering where they’d put the chair they read in every morning. When every surface looks immaculate, it’s hard to picture your own habits in the space.",
+      "I started with the objects people arrange their days around. A reading chair, a bedside table or a particular lamp can say a lot about its owner. I used those familiar shapes to introduce Arketype’s approach to designing a home.",
+      "I reduced each piece to a silhouette so the spaces between objects became part of the composition. Olive, sand and cream echo the materials in the interiors. In the photographs I kept the light neutral so the warmth comes from the wood and fabrics.",
+      "I’d love a client to bring the brochure to a first meeting, point to a chair and start talking about their morning routine. That conversation gives the studio something personal to design around."
     ],
     images: [
       {"name":"interior","alt":"Arketype interior and wordmark","width":1080,"height":1350},
@@ -104,12 +104,12 @@ const caseStudies = [
     title: "Thérapeau",
     slug: "therapeau",
     category: "Branding / Skincare packaging",
-    description: "A skincare range held together by a shared label and a soft colour for each product.",
+    description: "A skincare concept that gives people a visual vocabulary for how their skin feels.",
     chapters: [
-      "A cream jar gives a label plenty of width and very little height. A narrow tube does the opposite. I needed the range to feel related while making it easy to tell products apart in a daily routine.",
-      "I treated the brand name as a familiar landmark and gave each product a colour of its own. Someone looking for the same product each morning could recognise it by both shape and shade.",
-      "I adjusted the spacing around the wordmark for each container and set the product details beneath it. I paired sage with the emulsion, lavender with the balm and soft pink with the cream jar.",
-      "The group photograph shows how the shared lettering connects the different containers. In individual campaign images, I extended each pack’s colour into the background so a single product could carry the composition."
+      "It’s easy to say, “My skin feels tight after I wash my face.” It’s much harder to turn that feeling into a choice between a shelf full of serums, creams and balms, especially when the labels lead with ingredients.",
+      "I built the range around five states people could recognise in their own skin. Each state has a name and a symbol, giving someone a starting point even if they’ve never read an ingredient list.",
+      "I borrowed curves from the serif lettering to draw five symbols. Stable holds the curves in balance. Stressed squeezes them together, while Sensitized ripples like a wave. Depleted leaves a conspicuous gap. For Overworked, I crowded the space until it felt like too much.",
+      "I wanted someone to be able to point to a symbol and say, “That’s how it feels.” From there, they could narrow down the range, read the product details and ask more specific questions before choosing."
     ],
     images: [
       {"name":"collection-detail","alt":"Thérapeau packaging family in pastel colours","width":1080,"height":1350},
@@ -124,12 +124,12 @@ const caseStudies = [
   "title": "Meme My Day",
   "slug": "meme-my-day",
   "category": "Creative Campaign / Thesis",
-  "description": "A thesis project for Bangkok’s BTS commute. A rabbit on a station poster invites passengers to turn the mood of their journey into a meme.",
+  "description": "My thesis turns the rush-hour commute on Bangkok’s BTS into a chance to share a joke.",
   chapters: [
-      "While observing rush hour at Siam station for my thesis, I kept coming back to the short stretches of waiting between trains. What could someone do in that time to share a frustrating moment with another commuter?",
-      "I imagined a station poster that passengers could finish themselves. An orange rabbit would set up the joke, and each rider could give it a mood and a caption drawn from their own journey.",
-      "I mapped out possible placements on signs, advertising panels and floors. I then built a Figma prototype that takes riders from a QR code to a mobile editor where they can choose a mood, pick a meme and change the text.",
-      "I chose a mobile site so riders could start from a poster without installing an app. The prototype also includes a shared Meme World gallery and a LINE entry point, giving the idea a life beyond the wait for one train."
+      "At Siam station, I watched people wait shoulder to shoulder. My research with students, workers and visitors kept bringing me back to a feeling that’s hard to voice in public. You’re exhausted, and everyone else seems to be coping.",
+      "I thought about how much easier it is to send a friend a meme than to explain a difficult day. What if the people on the platform could do that for each other while they waited for a train?",
+      "An orange rabbit stands out against the grey carriage. Even at a distance, its slumped pose says “exhausted”. A station QR code opens the prototype, where riders pick a mood, write a caption and share it in Meme World.",
+      "I imagined a rider spotting a stranger’s meme about a terrible Tuesday and thinking, “Me too.” Even someone who never posts could feel a little less alone on the way home."
     ],
   "images": [
     {
@@ -192,12 +192,12 @@ const caseStudies = [
     "title": "JOMO",
     "slug": "jomo",
     "category": "Social Media",
-    "description": "Four months of pet-care posts, from summer safety guides to the small habits that make life with a dog or cat easier.",
+    "description": "Four months of social content about the everyday puzzles of living with dogs and cats.",
     "chapters": [
-      "A pet owner scrolling past a post about heatstroke needs to recognise the subject quickly. A playful story about cat personalities can take its time. Both had to feel like JOMO.",
-      "I started each post with a moment an owner might recognise, like a dog panting in the heat or a cat refusing its food. That gave each headline a question to answer and each album a reason to keep swiping.",
-      "I used close-up pet photographs, large Thai headlines and small hand-drawn accents. In the summer guides I gave each tip its own frame. For the cat personality series, I arranged portraits like snapshots on pink paper.",
-      "The single posts pair one message with a product or a familiar expression. Longer topics unfold across several frames so readers can pause on a particular tip without losing their place."
+      "When a dog turns away from a bowl, it’s tempting to call them picky. For the person feeding them, that moment can quickly become a worry. Is it the food? Is something making them uncomfortable? What should I pay attention to?",
+      "I started with the behaviour an owner can actually see. In one post, a little dog looks away from a plate of chicken. Giving the dog a voice let me raise the possibility of food sensitivity without making the owner feel blamed.",
+      "I placed the dog’s reply in a small speech bubble beneath a bold Thai headline. For longer topics, like caring for a dog’s skin, I gave each everyday task its own photograph and slide so readers could stop at the one they needed.",
+      "I wanted owners to come away with a better question about their pet’s behaviour. A post worth saving for bath day or sharing with the person who fills the bowl would give JOMO a useful place in that routine."
     ],
     "months": [
       {
@@ -291,12 +291,12 @@ const caseStudies = [
     "title": "Plafin",
     "slug": "plafin",
     "category": "Social Media",
-    "description": "A series of snack ads that takes Plafin from summer outings to rainy commutes, with a different story for each occasion.",
+    "description": "Finding a little “fin” on a long day. A social campaign built around the Thai expression for a moment of pure satisfaction.",
     "chapters": [
-      "A pack shot tells people what the snack looks like. The challenge across five months of posts was to give people a fresh reason to picture themselves opening it.",
-      "I used the Thai word ‘fin’ in the brand name as a prompt. What makes a small break feel satisfying? A cold drink at the beach, a bite between tasks and a snack shared with family gave me different answers.",
-      "I paired bold Thai lettering with the red and yellow packs. Bright blues set the scene for summer. In July, darker street photography and a rainy windscreen gave the warm packaging a sharper contrast.",
-      "The summer album puts a different pairing on each slide. The July diptych uses its first frame to set up a frustrating day and the second to show the snack break. Each sequence follows the timing of its own story."
+      "Some days the journey home takes forever and the work is still waiting when you get there. For someone stuck in traffic or finishing a deadline on the sofa, even a proper break can feel out of reach.",
+      "I took the last syllable of Plafin and asked where a tiny moment of “fin” might fit. The rain could keep falling and the laptop could stay open. The pleasure had to be small enough to fit into that very scene.",
+      "I paired the same sleepy expression behind the wheel and on the sofa. Red and orange clothes against exaggerated yellow surroundings borrow the colours of the packs. The repetition makes the two scenes feel like the setup and punchline of one joke.",
+      "The first reaction I hoped for was a laugh and a message to a friend who’d had the same day. The next time a deadline ran late, I wanted the sight of that yellow pack to bring the joke back."
     ],
     "months": [
       {
@@ -365,12 +365,12 @@ const caseStudies = [
     "title": "42 Tee-Off",
     "slug": "42teaoff",
     "category": "Social Media",
-    "description": "Golf club rentals, rewards and first lessons at 42 Tee-Off, with a Valentine’s invitation to try the range together.",
+    "description": "Social posts for a driving range, designed around the questions people hesitate to ask before their first swing.",
     "chapters": [
-      "A first visit to a driving range comes with practical questions. Can I rent clubs? How much will it cost? Do I need experience before I show up?",
-      "I gave each post one job, from explaining rental options to inviting someone along for a first swing.",
-      "I set prices and points in bold blocks of green and red. For the beginner post, I used the golf ball in the logo as the O in “NO” and paired it with a lesson in progress.",
-      "The rental card puts the rates side by side for a quick comparison. The Valentine’s post trades the price grid for an open sky and a couple on the course, leaving room for the invitation."
+      "A beginner can decide against a trip to the range before they’ve even looked up the address. Do I have to bring my own clubs? Will I feel out of place if I’ve never held one? What will it cost to try?",
+      "I pictured the conversation between two friends making plans. One needs to know they can rent equipment, the other needs reassurance that beginners belong. I gave each concern a post they could send to each other.",
+      "On the rental graphic, I put the prices side by side in red against the green of the range. For “No Experience Needed”, I made the golf ball the O in NO and showed an instructor helping with a first swing.",
+      "I wanted a first-timer to be able to pick a rental option and invite a friend without having to call the range first. The Valentine’s post gives them a playful way to make that invitation."
     ],
     "images": [
       {
@@ -403,12 +403,12 @@ const caseStudies = [
     "title": "Biomiii",
     "slug": "biomii",
     "category": "Social Media",
-    "description": "A social series for Biomiii that moves between product explainers, customer reviews and everyday family routines.",
+    "description": "A social series that helps people make sense of a probiotic supplement, one question at a time.",
     "chapters": [
-      "Ingredient names, daily routines and customer experiences all compete for space on a small screen. Giving them equal weight would make the posts hard to scan.",
-      "I built each composition around one familiar object or moment. A calendar introduces a daily routine, a family meal gives the product a setting and a stack of review cards brings customer voices forward.",
-      "I paired warm cream backgrounds with amber highlights and kept the green label visible. I used short headings, ingredient illustrations and small review cards to break up denser information.",
-      "The calendar can be read at a glance, while the ingredient guide gives readers space to pause over each term. The same type and colour cues carry through to the family photographs."
+      "Prebiotics, probiotics and postbiotics look almost identical when you’re scrolling. Someone trying to compare supplements can easily lose track of which term means what, let alone picture how a product would fit into an ordinary week.",
+      "I split the decision into smaller questions. What’s in the bottle? How would it fit into my day? What do other customers say? Each question called for a different way of showing the answer.",
+      "I lined up three ingredient illustrations so readers could compare the terms without scrolling. A calendar gave the routine a familiar shape. I used amber highlights to direct attention to key words and kept the green label visible across the series.",
+      "I wanted someone to be able to return to the ingredient guide while comparing labels. Keeping the customer comments on separate cards also gives readers a way to distinguish personal experiences from product information."
     ],
     "images": [
       {
