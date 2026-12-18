@@ -31,7 +31,7 @@ p, small, .footer-nav, .about-row { color: var(--muted); }
 }
 .sidebar { display: flex; flex-direction: column; justify-content: space-between; gap: 16px; min-width: 0; min-height: calc(100svh - 48px); }
 .landing .sidebar, .project .sidebar { position: sticky; top: 24px; align-self: start; }
-.landing h1, .about-copy h1 { color: #c6c6c6; }
+.landing h1, .about-copy h1, .service h1, .skill-list h2 { color: #c6c6c6; }
 .intro { font-size: clamp(16px, 1.39vw, 20px); line-height: 1.2; margin-top: 21px; }
 .landing .intro { color: #848484; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -327,7 +327,7 @@ details p { margin-block: 8px; }
   .project-cover::after, .project-cover span { display: none; }
   .service-image { height: auto; min-height: 0; }
   [data-page="home"] .project-caption, [data-page="skill"] .actions .skill-projects { display: none; }
-  .service h1, .skill-list article h2 { font-size: var(--mobile-title); color: #c6c6c6; line-height: 1.22; }
+  .service h1, .skill-list article h2 { font-size: var(--mobile-title); line-height: 1.22; }
   .service .intro, .skill-list p { font-size: 16px; line-height: 1.2; color: #848484; }
   .service .actions { margin-top: 40px; }
   .service .pill { padding: 8px; min-height: 35px; display: flex; }
