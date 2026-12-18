@@ -344,6 +344,7 @@ details p { margin-block: 8px; }
   .project summary { font-size: var(--mobile-action); min-height: 44px; }
   .about { gap: 16px; }
   .about-portrait {
+    --entry-position: 50% 20%;
     width: 100%;
     aspect-ratio: 358 / 271;
     object-fit: cover;

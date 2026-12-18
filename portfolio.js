@@ -150,7 +150,7 @@ function renderPage() {
     if (!element || contentKey(element) === previous[index]) return;
     const image = element instanceof HTMLImageElement;
     const frames = image
-      ? [{ objectPosition: element.matches(".about-portrait") ? "50% 20%" : "50% 46%" },
+      ? [{ objectPosition: "var(--entry-position, 50% 46%)" },
          { objectPosition: getComputedStyle(element).objectPosition }]
       : [{ transform: "translateY(5px)" }, { transform: "translateY(0)" }];
     entryAnimations.push(element.animate(frames, {
