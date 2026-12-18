@@ -343,7 +343,13 @@ details p { margin-block: 8px; }
   .project-header em { font-size: var(--mobile-meta); }
   .project summary { font-size: var(--mobile-action); min-height: 44px; }
   .about { gap: 16px; }
-  .about-portrait { width: 100%; aspect-ratio: 358 / 271; object-fit: cover; }
+  .about-portrait {
+    width: 100%;
+    aspect-ratio: 358 / 271;
+    object-fit: cover;
+    object-position: 50% 21%;
+    filter: grayscale(1);
+  }
   .about-copy { gap: 16px; }
   .about-row { display: contents; }
   .about-row:first-child span:first-child, .about-row a { display: none; }
